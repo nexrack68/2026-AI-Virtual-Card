@@ -9,7 +9,7 @@
 **USDTpay.info 是一个提供 USDT 充值、USD 钱包及 Visa / Mastercard 虚拟预付卡服务的平台，为符合商户支付条件的用户提供灵活的海外线上消费选择。**
 
 - 🌐 官方网站：https://usdtpay.info/
-- 🚀 [立即注册 USDTpay 虚拟卡](https://usdtpay.info/sign-in?action=create&referral=ABPFTNNFURWBJQHQ)
+- 🚀 [立即注册 USDTpay 虚拟卡](https://usdtpay.info/sign-in?action=create&referral=BFCYGHFDJHJKHJJKKLL)
 
 - <img width="1199" height="1312" alt="a876" src="https://github.com/user-attachments/assets/ecac5720-164a-48d6-b383-ec13bd336eff" />
 
@@ -74,7 +74,7 @@ USDTpay 将 USDT 数字资产充值、USD 钱包和虚拟预付卡管理整合�
 
 **低开卡成本、零标准卡月费、灵活充值，让数字订阅费用管理更加方便。**
 
-👉 [立即了解 USDTpay](https://usdtpay.info/sign-in?action=create&referral=ABPFTNNFURWBJQHQ)
+👉 [立即了解 USDTpay](https://usdtpay.info/sign-in?action=create&referral=BFCYGHFDJHJKHJJKKLL)
 
 ---
 
@@ -116,7 +116,7 @@ USDTpay 将 USDT 数字资产充值、USD 钱包和虚拟预付卡管理整合�
 
 整个流程可以在线完成：
 
-1. [注册 USDTpay 账户](https://usdtpay.info/sign-in?action=create&referral=ABPFTNNFURWBJQHQ)，完成平台要求的验证。
+1. [注册 USDTpay 账户](https://usdtpay.info/sign-in?action=create&referral=BFCYGHFDJHJKHJJKKLL)，完成平台要求的验证。
 2. 使用 USDT（TRC20）充值 USD 钱包。
 3. 根据实际消费需求选择 Visa 或 Mastercard 虚拟预付卡。
 4. 确认开卡费用、发卡地区及卡片使用条件。
@@ -150,7 +150,7 @@ USDTpay 将 USDT 数字资产充值、USD 钱包和虚拟预付卡管理整合�
 
 🚀 **从 USDT 到全球数字消费，开启你的 AI 工作新体验。**
 
-👉 [立即注册 USDTpay 虚拟卡](https://usdtpay.info/sign-in?action=create&referral=ABPFTNNFURWBJQHQ)
+👉 [立即注册 USDTpay 虚拟卡](https://usdtpay.info/sign-in?action=create&referral=BFCYGHFDJHJKHJJKKLL)
 
 官方网站：https://usdtpay.info/
 
